@@ -5,8 +5,8 @@ importance of caring for animals. Merge identical pets to heal them, level
 them up and find them a new home.
 
 <p align="center">
-  <img src="docs/gameplay.png" width="320" alt="Gameplay">
-  <img src="docs/gallery.png" width="320" alt="Pet gallery">
+  <img src="docs/gameplay.jpg" width="320" alt="Gameplay">
+  <img src="docs/store.jpg" width="320" alt="Pet gallery">
 </p>
 
 ▶ **[Play in browser](https://sddney.github.io/ClickAndCareWeb/)**
