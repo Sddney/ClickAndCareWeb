@@ -14,7 +14,7 @@ them up and find them a new home.
 
 In Kazakhstan, hundreds of thousands of stray animals are caught and euthanized
 every year, and shelters are overcrowded and short on resources. ClickAndCare
-is game that encourages empathy and responsible attitudes toward animals.
+is a game that encourages empathy and responsible attitudes toward animals.
 
 Built by **SkyPlus team** as a team project. 
 
