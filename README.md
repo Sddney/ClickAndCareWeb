@@ -4,6 +4,9 @@ A charity merge/idle game that raises awareness of animal shelters and the
 importance of caring for animals. Merge identical pets to heal them, level
 them up and find them a new home.
 
+![Gameplay](docs/gameplay.jpg)
+![Pet gallery](docs/store.jpg)
+
 ▶ **[Play in browser](https://sddney.github.io/ClickAndCareWeb/)**
 
 > This repository contains only the **WebGL build** of the game. 
